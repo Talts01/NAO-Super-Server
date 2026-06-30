@@ -1,0 +1,111 @@
+# ==========================================
+# GITIGNORE - Python NAO Robot Sensor Fusion Super Server
+# ==========================================
+
+# --- Python & Virtual Environments ---
+# Cache di compilazione Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuzioni e pacchetti
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Ambienti virtuali
+.venv/
+venv/
+ENV/
+env/
+custom_envs/
+
+# --- Modelli AI (File Pesanti) ---
+# Modelli YOLO, PyTorch, Wav2Vec2, TensorFlow, ecc.
+*.onnx
+*.pt
+*.bin
+*.pth
+*.ckpt
+*.pb
+*.tflite
+*.h5
+*.weights
+
+# --- File Multimediali (Test Locali) ---
+# Audio
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Video
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Immagini
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# --- Log & Output dei Test ---
+# File di log generati a runtime
+*.log
+logs/
+
+# File di output dati (es. CSV generati da sensori/test)
+*.csv
+
+# Cache e report di testing (pytest, coverage)
+.pytest_cache/
+.htmlcov/
+htmlcov/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# --- File di Sistema & IDE ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Ehthumbs.db
+desktop.ini
+
+# VS Code & JetBrains (PyCharm)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo

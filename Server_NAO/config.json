@@ -1,0 +1,32 @@
+{
+    "sistema": {
+        "nome_progetto": "Super Server NAO",
+        "versione": "1.0",
+        "debug_mode": true
+    },
+    "rete": {
+        "host_ip": "0.0.0.0",
+        "porta_video_tcp": 8080,
+        "porta_audio_ws": 8765,
+        "timeout_connessione_secondi": 5.0
+    },
+    "modelli_ai": {
+        "yolo_task": "detect",
+        "target_primario": "dog",
+        "audio_sample_rate_hz": 16000
+    },
+    "audio": {
+        "window_size_secondi": 5.0,
+        "buffer_size_secondi": 60.0
+    },
+    "cervello_cognitivo": {
+        "soglia_audio_severa": 0.85,
+        "soglia_audio_agevolata": 0.50,
+        "soglia_visione_minima": 0.65,
+        "memoria_breve_termine_secondi": 3.0
+    },
+    "robot_fisico": {
+        "abilita_feedback_vocale": true,
+        "messaggio_rilevamento": "Ciao cagnolino, ti vedo e ti sento benissimo!"
+    }
+}
