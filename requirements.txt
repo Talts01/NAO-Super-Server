@@ -1,0 +1,12 @@
+torch
+torchvision
+torchaudio
+ultralytics
+websockets
+opencv-python
+numpy
+Pillow
+onnx
+onnxruntime
+timm
+scikit-learn

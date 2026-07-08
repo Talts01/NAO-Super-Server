@@ -38,7 +38,7 @@ L'elaborazione delle reti neurali esige un ambiente Python moderno.
 
 È vivamente raccomandato l'uso di un ambiente virtuale (es. `conda` o `venv`):
 ```bash
-pip install torch torchvision torchaudio ultralytics websockets opencv-python numpy Pillow onnxruntime timm
+pip install torch torchvision torchaudio ultralytics websockets opencv-python numpy Pillow onnx onnxruntime timm scikit-learn
 ```
 
 ### 2. Ambiente Client (Robot NAO)
