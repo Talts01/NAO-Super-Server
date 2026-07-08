@@ -34,17 +34,7 @@ ENV/
 env/
 custom_envs/
 
-# --- Modelli AI (File Pesanti) ---
-# Modelli YOLO, PyTorch, Wav2Vec2, TensorFlow, ecc.
-*.onnx
-*.pt
-*.bin
-*.pth
-*.ckpt
-*.pb
-*.tflite
-*.h5
-*.weights
+
 
 # --- File Multimediali (Test Locali) ---
 # Audio

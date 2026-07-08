@@ -13,7 +13,7 @@ Il Server funge da orchestratore asincrono e motore di Sensor Fusion. Deve esser
 3. Posizionarsi nella directory specifica del server ed eseguire il main loop:
 
 ```bash
-cd C:\Server_NAO\
+cd Server_NAO
 python main_super_server.py
 ```
 
@@ -31,7 +31,7 @@ L'avvio sincronizzato dei client Live (audio e video) è delegato a un orchestra
 2. Aprire un nuovo terminale, posizionarsi nella directory root del progetto e lanciare lo script di sincronizzazione:
 
 ```bash
-cd C:\Client_NAO\test_live\
+cd Client_NAO\test_live\
 python run_sync_test.py
 ```
 
@@ -49,7 +49,7 @@ Per verificare l'algoritmo di Sensor Fusion in modo deterministico e ripetibile,
 2. Posizionarsi nella directory di test locale:
 
 ```bash
-cd C:\Client_NAO\test_locale\
+cd Client_NAO\test_locale\
 ```
 
 3. **Inizializzazione Client Video Locale:**
